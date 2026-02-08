@@ -1,0 +1,27 @@
+# --- Web Framework & API ---
+fastapi             # High-performance web framework
+uvicorn[standard]   # ASGI server to run FastAPI
+pydantic-settings   # Environment variable management (Standard 5.b)
+python-multipart    # To handle form data/file uploads if needed
+
+# --- Web Scraping Stack ---
+scrapy              # The core scraping engine
+crochet             # To run Scrapy inside FastAPI (handles Twisted loops)
+itemadapter         # To handle Scrapy items easily
+
+# --- NLP & Machine Learning ---
+torch               # Deep Learning backend for BERT
+transformers        # Hugging Face library for BERT models
+pandas              # Data manipulation and cleaning
+numpy               # Numerical operations
+scikit-learn        # For evaluation metrics (F1-score, Precision)
+
+# --- Utilities & Logging ---
+python-dotenv       # Loading secrets from .env
+loguru              # Advanced logging (Standard 5.a)
+httpx               # For making async HTTP requests
+tqdm                # Progress bars for long processing tasks
+
+# --- Quality & Testing ---
+pytest              # Running unit tests
+black               # Code formatting
